@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment | Smartphone Labo</title>
+<meta name="description" content="Les messages tombent tous d'un coup quand on déverrouille le téléphone, ou n'arrivent jamais : la chaîne complète d'une notification, le test en trois minutes et les réglages qui la coupent.">
+<link rel="canonical" href="https://smartphone-labo.fr/2026/12/notifications-qui-n-arrivent-plus-ou-en-retard-ou-ca-bloque-vraiment">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Smartphone Labo">
+<meta property="og:title" content="Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment | Smartphone Labo">
+<meta property="og:description" content="Les messages tombent tous d'un coup quand on déverrouille le téléphone, ou n'arrivent jamais : la chaîne complète d'une notification, le test en trois minutes et les réglages qui la coupent.">
+<meta property="og:url" content="https://smartphone-labo.fr/2026/12/notifications-qui-n-arrivent-plus-ou-en-retard-ou-ca-bloque-vraiment">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Smartphone Labo" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Slab"}, "publisher": {"@type": "Organization", "name": "Smartphone Labo"}, "mainEntityOfPage": "https://smartphone-labo.fr/2026/12/notifications-qui-n-arrivent-plus-ou-en-retard-ou-ca-bloque-vraiment", "description": "Les messages tombent tous d'un coup quand on déverrouille le téléphone, ou n'arrivent jamais : la chaîne complète d'une notification, le test en trois minutes et les réglages qui la coupent.", "inLanguage": "fr-FR", "image": "https://smartphone-labo.fr/img/7f52dd5ef19096a9.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://smartphone-labo.fr/"}, {"@type": "ListItem", "position": 2, "name": "Trucs et astuces", "item": "https://smartphone-labo.fr/categorie/trucs-et-astuces/"}, {"@type": "ListItem", "position": 3, "name": "Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap hbar">
+<a class="brand" href="/">Smartphone Labo<span>.</span></a>
+<nav class="main"><a href="/categorie/news/">News</a><a href="/categorie/samsung/">Samsung</a><a href="/categorie/smartphones/">Smartphones</a><a href="/categorie/trucs-et-astuces/">Trucs et astuces</a><a href="/categorie/apple/">Apple</a><a href="/categorie/pratiques/">Pratiques</a><a href="/partenaires">Partenaires</a><a href="/tous-les-articles">Tous les articles par marque et référence</a></nav>
+</div></header>
+<div class="wrap"><div class="crumb"><a href="/">Accueil</a> &rsaquo; <a href="/categorie/trucs-et-astuces/">Trucs et astuces</a> &rsaquo; Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment</div><article class="post"><h1>Notifications qui n'arrivent plus, ou avec trois heures de retard : où ça bloque vraiment</h1><div class="pmeta"><time datetime="2026-12-10">10 décembre 2026</time><a class="tag" href="/categorie/trucs-et-astuces/">Trucs et astuces</a><a class="tag" href="/categorie/pratiques/">Pratiques</a></div><div class="content"><div>
+<section>
+<figure class="image-align-center" style="margin:10px 0px 10px 0px"><img loading="lazy" decoding="async" alt="Écran d'accueil d'un iPhone affichant les icônes de messagerie et de réseaux sociaux, sans aucune pastille de notification" src="/img/7f52dd5ef19096a9.png" /></figure>
+
+<p>Le symptôme se décrit toujours de la même manière, et il a deux visages. Premier visage : plus rien n'arrive. On découvre en ouvrant l'application qu'un message attendait depuis le matin, qu'un rendez-vous a été déplacé, qu'un livreur a sonné pendant qu'on avait le téléphone en main. Second visage, plus déroutant encore : tout arrive, mais en bloc, au moment précis où l'on déverrouille l'écran. Cinq vibrations coup sur coup, pour des messages envoyés il y a deux heures.</p>
+
+<p>Dans les deux cas, le réflexe est le même : on soupçonne l'application, on la désinstalle, on la réinstalle, et le problème revient trois jours plus tard. C'est logique, parce que l'application n'est presque jamais la coupable. Une notification est le résultat d'une chaîne qui compte six maillons, dont quatre ne lui appartiennent pas. Tant qu'on ne sait pas lequel a lâché, on change de pansement sans voir la plaie. Nous reprenons ici la méthode habituelle de la rubrique <a href="/categorie/trucs-et-astuces/">Trucs et astuces</a> : situer la panne avant de la traiter, commencer par ce qui est gratuit et réversible, et ne parler de pièce qu'en dernier.</p>
+</section>
+
+<section>
+<h3>Ce qu'une notification traverse avant d'apparaître</h3>
+
+<p>Quand un correspondant vous écrit, son message ne voyage pas directement d'un téléphone à l'autre. Il passe par le serveur de l'application, qui confie l'alerte au service de notification du système — APNs chez Apple, Firebase Cloud Messaging chez Google. Ce service pousse ensuite un petit paquet vers votre appareil, qui doit être joignable sur le réseau. Le système le reçoit, vérifie que l'application a le droit d'afficher quelque chose, vérifie qu'aucun mode de silence n'est actif, puis réveille l'application pour qu'elle aille chercher le contenu complet. Et seulement là, la bannière s'affiche.</p>
+
+<ul>
+	<li><strong>Le serveur de l'application.</strong> Rarement en cause, sauf panne générale — qui touche alors tout le monde en même temps.</li>
+	<li><strong>Le service de push du système.</strong> Une seule connexion permanente, partagée par toutes les applications. S'il est coupé, plus rien ne passe, pour aucune application.</li>
+	<li><strong>Le réseau.</strong> Wi-Fi endormi, données mobiles coupées pour l'application, VPN ou DNS privé mal configuré : le paquet n'arrive jamais.</li>
+	<li><strong>Les autorisations.</strong> Un refus donné une fois au premier lancement suffit à museler définitivement une application.</li>
+	<li><strong>Les modes de silence.</strong> Concentration, Ne pas déranger, résumé programmé : la notification est reçue, mais rangée au lieu d'être montrée.</li>
+	<li><strong>L'économie d'énergie.</strong> Le maillon le plus fréquent sur Android, et le seul qui produit le symptôme « tout arrive d'un coup au déverrouillage ».</li>
+</ul>
+
+<p>Cette liste est aussi l'ordre de diagnostic. Un symptôme qui touche <em>toutes</em> les applications désigne le réseau, le push ou un mode de silence. Un symptôme qui ne touche <em>qu'une</em> application désigne ses autorisations ou ses restrictions d'arrière-plan. C'est la première question à se poser, et elle élimine déjà la moitié des causes.</p>
+</section>
+
+<section>
+<h3>Le test en trois minutes qui situe la panne</h3>
+
+<p>Avant de toucher à un réglage, il faut un point de comparaison fiable. Demandez à quelqu'un de vous envoyer un message, ou envoyez-vous un courriel depuis un autre appareil, et faites les quatre observations suivantes dans l'ordre.</p>
+
+<ul>
+	<li><strong>Écran allumé, application fermée.</strong> La notification arrive-t-elle tout de suite ? Si oui, la chaîne fonctionne : le problème est ailleurs, dans la mise en veille.</li>
+	<li><strong>Écran éteint, téléphone posé dix minutes.</strong> Rallumez sans déverrouiller. Si la bannière apparaît seulement à ce moment-là, vous tenez un cas d'économie d'énergie, pas une panne.</li>
+	<li><strong>En Wi-Fi, puis en données mobiles.</strong> Coupez le Wi-Fi, refaites le test. Si tout redevient instantané sur le réseau mobile, c'est le Wi-Fi domestique ou son réglage de veille qu'il faut regarder.</li>
+	<li><strong>Une autre application.</strong> Faites-vous envoyer un courriel et un message sur une messagerie différente. Deux applications muettes en même temps ne sont jamais deux pannes séparées.</li>
+</ul>
+
+<p>Notez les résultats. Ces quatre lignes valent tous les forums du monde, parce qu'elles disent si la notification n'arrive pas, ou si elle arrive et n'est pas montrée. Ce sont deux pannes différentes, qui ne se réparent pas au même endroit.</p>
+
+<blockquote>Une notification qui tombe en retard est une notification qui est bien arrivée. Le problème n'est alors pas la réception : c'est le réveil. Un appareil qui ne reçoit vraiment rien ne rattrape jamais son retard au déverrouillage — il reste muet, même après.</blockquote>
+</section>
+
+<section>
+<h3>Les modes qui coupent le son sans rien casser</h3>
+
+<p>Sur les deux systèmes, plusieurs mécanismes différents peuvent silencieusement mettre une application de côté, et ils se cumulent. Sur iPhone, les modes Concentration sont les premiers suspects : un mode activé par erreur, ou programmé par horaire ou par lieu lors d'une configuration oubliée, filtre les personnes et les applications autorisées. Le résumé programmé des notifications est le second : il regroupe les alertes jugées non urgentes et les livre à heure fixe, deux fois par jour, ce qui produit exactement l'impression d'un retard de plusieurs heures. Vérifiez aussi, application par application, que les notifications sont autorisées, que les bannières sont « persistantes » plutôt que « temporaires », et que l'option de notification sensible au temps est active pour ce qui compte.</p>
+
+<p>Sur Android, le couple Ne pas déranger et mode Conduite joue le même rôle, auxquels s'ajoutent les canaux de notification : chaque application déclare plusieurs catégories — messages, appels, promotions, rappels — et chacune se désactive séparément. Une mise à jour peut en ajouter une nouvelle, muette par défaut. C'est la raison la plus fréquente pour laquelle une seule conversation ne sonne plus alors que le reste fonctionne.</p>
+
+<p>Si, en plus du silence des bannières, le téléphone ne produit plus aucun son d'appel, le problème n'est plus celui des notifications mais celui du son lui-même : nous avons détaillé ce tri dans notre guide sur le <a href="/2026/12/telephone-qui-ne-sonne-plus-mode-silencieux-ecouteurs-oublies-ou-haut-parleur-en-panne">téléphone qui ne sonne plus</a>, où le test des trois sons sépare le réglage oublié de la panne de haut-parleur.</p>
+</section>
+
+<section>
+<h3>Android : l'économie d'énergie, première cause des retards</h3>
+
+<p>C'est de loin le maillon le plus souvent responsable, et c'est aussi le plus mal compris, parce qu'il ne s'agit pas d'un défaut mais d'une fonctionnalité. Depuis Android 6, le système endort les applications inactives : lorsque l'appareil reste immobile, écran éteint et débranché, il suspend les accès réseau, diffère les alarmes et regroupe les tâches dans de courtes fenêtres de maintenance. Les mécanismes s'appellent Doze et App Standby, et Google les documente précisément dans son <a href="https://developer.android.com/training/monitoring-device-state/doze-standby" rel="nofollow noopener" target="_blank">guide d'optimisation pour Doze et App Standby</a> : seules les notifications déclarées urgentes réveillent l'appareil, les synchronisations de fond étant volontairement différées ou limitées.</p>
+
+<p>Par-dessus ce comportement standard, la plupart des constructeurs ajoutent leur propre couche, souvent beaucoup plus agressive — gestion d'arrière-plan, applications mises en veille profonde, listes d'applications « non surveillées ». Une application que l'on utilise peu y bascule automatiquement au bout de quelques jours, et ses notifications cessent sans prévenir. Le remède est toujours le même : ouvrir les réglages de batterie, chercher l'optimisation ou la gestion de l'arrière-plan, et passer manuellement en « non restreint » les deux ou trois applications dont les alertes comptent vraiment. Deux ou trois, pas vingt : chaque exception coûte de l'autonomie, et c'est précisément l'arbitrage que nous décrivions en traquant <a href="/2026/11/telephone-qui-se-vide-pendant-la-nuit-traquer-la-consommation-en-veille">la consommation en veille d'un téléphone qui se vide la nuit</a>.</p>
+
+<p>Le même raisonnement vaut dans l'autre sens : une application qui reste éveillée en permanence pour guetter ses messages pèse lourd sur la batterie. C'est un vieux sujet du blog, et la liste des <a href="/2021/08/les-applications-qui-tuent-l-autonomie-de-votre-smartphone">applications qui tuent l'autonomie d'un smartphone</a> n'a pas tellement changé : messageries, réseaux sociaux et applications de suivi occupent toujours les premières places. Autoriser le réveil d'une messagerie se justifie ; l'autoriser à un jeu, beaucoup moins.</p>
+</section>
+
+<section>
+<h3>iPhone : actualisation en arrière-plan et notifications sensibles au temps</h3>
+
+<p>Apple est plus discret sur les mécanismes, mais le principe est identique. L'actualisation en arrière-plan, le mode économie d'énergie et l'apprentissage des habitudes d'usage déterminent quand une application est autorisée à aller chercher ses données. L'économie d'énergie, en particulier, suspend l'actualisation tant qu'elle est active — et comme elle s'enclenche automatiquement à 20 % de charge, un téléphone qu'on laisse vivre sous la barre des 20 % toute la journée se retrouve durablement en retard sur ses notifications, sans que rien ne soit cassé.</p>
+
+<p>Trois réglages méritent un passage en revue : l'actualisation en arrière-plan, activée au moins en Wi-Fi pour les applications importantes ; les notifications sensibles au temps, qui autorisent une application à percer un mode Concentration ; et la livraison immédiate contre le résumé programmé. Enfin, un détail qui coûte des heures de recherche : une montre connectée appairée détourne les notifications du téléphone dès que celui-ci est verrouillé. Si les alertes semblent avoir disparu, vérifiez d'abord qu'elles ne s'affichent pas sagement au poignet.</p>
+</section>
+
+<section>
+<h3>Quand c'est le réseau, et non le téléphone</h3>
+
+<p>Le push a besoin d'une connexion ouverte en permanence. Tout ce qui la ferme ou la filtre produit un silence complet, sur toutes les applications à la fois. Quatre coupables reviennent sans cesse.</p>
+
+<ul>
+	<li><strong>Un VPN resté actif.</strong> Installé pour un voyage ou fourni par un employeur, il peut bloquer ou dérouter le trafic de notification. Coupez-le une heure pour trancher.</li>
+	<li><strong>Un DNS privé mal renseigné.</strong> Sur Android, un champ DNS privé contenant un hôte erroné coupe la résolution sans message d'erreur visible.</li>
+	<li><strong>L'économiseur de données.</strong> Il bloque l'arrière-plan des applications non placées en exception, exactement comme une restriction de batterie.</li>
+	<li><strong>Un Wi-Fi qui s'endort ou qui décroche.</strong> Si la connexion saute en permanence, le push se reconnecte en boucle et les notifications arrivent par paquets. Le test décisif consiste à couper le Wi-Fi une heure : si tout redevient instantané en données mobiles, c'est l'installation domestique qu'il faut reprendre, pas le téléphone.</li>
+</ul>
+
+<p>Un dernier cas, plus rare mais net : un appareil qui perd régulièrement le réseau mobile, par faiblesse d'antenne ou défaut de carte SIM, ne peut évidemment pas recevoir ses notifications hors Wi-Fi. Le signe distinctif est que les appels et les SMS souffrent aussi, ce qui oriente vers une tout autre famille de pannes.</p>
+</section>
+
+<section>
+<h3>Les causes bêtes qu'on oublie de vérifier</h3>
+
+<p>Avant d'aller plus loin, quatre vérifications qui prennent deux minutes et règlent un dossier sur cinq.</p>
+
+<ul>
+	<li><strong>La date et l'heure.</strong> Si elles ne sont pas réglées automatiquement et qu'elles dérivent, les connexions sécurisées échouent et le push décroche. C'est brutal et invisible.</li>
+	<li><strong>Le compte déconnecté.</strong> Un compte Google ou Apple dont le mot de passe a été changé ailleurs reste affiché comme présent mais ne synchronise plus rien.</li>
+	<li><strong>La mise en veille automatique des applications inutilisées.</strong> Android retire les autorisations d'une application qu'on n'a pas ouverte depuis plusieurs mois, notifications comprises, et ne le signale qu'en petit.</li>
+	<li><strong>Le stockage saturé.</strong> Un téléphone sans espace libre ne peut plus écrire les messages entrants ni mettre ses applications à jour. Le symptôme ressemble à une panne de notification, et c'est une panne de place — nous avons montré <a href="/2026/11/stockage-plein-ou-partent-vraiment-les-gigaoctets-de-votre-smartphone">où partent vraiment les gigaoctets d'un smartphone</a> et comment en récupérer sans rien perdre.</li>
+</ul>
+</section>
+
+<section>
+<h3>Ce que ça coûte, et le moment où l'atelier devient utile</h3>
+
+<p>Disons-le franchement : dans l'immense majorité des cas, la réparation coûte zéro euro et tient en quelques réglages. C'est une bonne nouvelle, mais c'est aussi pourquoi il faut résister à la tentation d'acheter une solution. Aucune application de « réparation des notifications » ne corrige une restriction d'arrière-plan, et la plupart ne font qu'ajouter un processus de plus à surveiller.</p>
+
+<p>Si les réglages ne donnent rien, il reste deux cartouches gratuites, dans cet ordre. La réinitialisation des réglages réseau efface les réseaux Wi-Fi enregistrés, les appairages Bluetooth et la configuration de l'opérateur, sans toucher aux données personnelles : notez vos mots de passe Wi-Fi avant. Ensuite, la sauvegarde complète suivie d'une remise à zéro du téléphone tranche définitivement entre logiciel et matériel — si le problème survit à une installation propre, il n'est pas logiciel.</p>
+
+<p>L'atelier n'a vraiment sa place que dans un cas de figure : lorsque le téléphone perd aussi le réseau, les appels ou le Wi-Fi par intermittence, c'est-à-dire lorsque les notifications ne sont qu'un symptôme parmi d'autres. On parle alors d'antenne, de connecteur coaxial déplacé ou de puce radio. Un connecteur à reclipser ou une nappe d'antenne à remplacer se situe autour de 40 à 80 € pose comprise ; une intervention de micro-soudure sur la puce radio monte à 90 à 150 € et ne se pratique pas partout. Précisez toujours si une réparation récente a eu lieu : un coaxial oublié après un changement d'écran est une cause classique, et sa remise en place coûte infiniment moins cher qu'un diagnostic à l'aveugle.</p>
+</section>
+
+<section>
+<h3>FAQ : les questions qui reviennent</h3>
+
+<div class="faq-item">
+<h4 style="font-size:14px; color:#333333">Pourquoi tous mes messages arrivent-ils d'un coup quand je déverrouille ?</h4>
+
+<p>Parce qu'ils étaient déjà arrivés. Le système les a reçus et mis de côté pendant que l'appareil dormait, puis a réveillé les applications au moment où vous avez repris le téléphone en main. C'est la signature d'une restriction d'arrière-plan ou d'un mode économie d'énergie, pas celle d'une panne de réception. Levez la restriction sur les deux ou trois applications qui comptent, et le retard disparaît.</p>
+</div>
+
+<div class="faq-item">
+<h4 style="font-size:14px; color:#333333">Une seule application est muette, les autres fonctionnent. Que regarder ?</h4>
+
+<p>Trois choses, dans l'ordre : ses autorisations de notification dans les réglages du système, ses canaux de notification ou ses catégories dans l'application elle-même, et sa restriction de batterie. Une mise à jour ajoute parfois un canal désactivé par défaut, ce qui coupe une seule catégorie d'alertes — typiquement les messages d'un groupe — en laissant le reste intact.</p>
+</div>
+
+<div class="faq-item">
+<h4 style="font-size:14px; color:#333333">Faut-il désinstaller et réinstaller l'application ?</h4>
+
+<p>C'est rarement utile et parfois coûteux : vous perdez l'historique local des conversations qui ne sont pas sauvegardées ailleurs. Réservez-le au cas où l'application refuse d'afficher son écran d'autorisations, et faites une sauvegarde de ses données avant. Dans tous les autres cas, les réglages suffisent.</p>
+</div>
+
+<div class="faq-item">
+<h4 style="font-size:14px; color:#333333">Mon téléphone a cinq ans. Est-ce simplement l'âge ?</h4>
+
+<p>Non, pas pour ce symptôme. Ce qui change avec le temps, c'est le nombre d'applications installées, l'agressivité croissante de l'économie d'énergie à chaque version du système, et l'accumulation de modes programmés oubliés. Un appareil ancien qui ne reçoit plus les correctifs peut en revanche accumuler des incompatibilités réseau : si le test en trois minutes ne donne rien et que les appels souffrent aussi, c'est un autre dossier.</p>
+</div>
+</section>
+
+<section>
+<h3>Ce qu'il faut retenir</h3>
+
+<p>Une notification absente et une notification en retard ne sont pas la même panne. La première signale un blocage dans la réception — autorisation refusée, réseau filtré, compte déconnecté, push coupé. La seconde signale un blocage dans le réveil, et dans neuf cas sur dix il s'agit d'une économie d'énergie qui fait exactement ce qu'on lui a demandé.</p>
+
+<p>La bonne démarche tient en trois gestes. Qualifier d'abord : une seule application ou toutes, en retard ou jamais. Vérifier ensuite ce qui est gratuit et réversible : modes de silence, autorisations, canaux, restriction de batterie, VPN, date et heure, espace libre. Ne parler de matériel qu'en dernier, et seulement si les appels et le réseau souffrent également. C'est la même logique que pour n'importe quelle panne de téléphone : le diagnostic coûte moins cher que la réparation, et il évite presque toujours d'en payer une.</p>
+</section>
+
+<footer>
+<p><em>Retrouvez d'autres astuces et guides techniques sur <a href="/">Smartphone Labo</a> et explorez nos dossiers sp&eacute;cialis&eacute;s sur le d&eacute;pannage et la r&eacute;paration pour garder vos appareils au sommet de leur forme.</em></p>
+</footer>
+</div>
+    </div>
+  </div></div></article><div class="related"><h2>À lire également</h2><div class="rel"><a href="/2026/12/telephone-qui-ne-sonne-plus-mode-silencieux-ecouteurs-oublies-ou-haut-parleur-en-panne">T&eacute;l&eacute;phone qui ne sonne plus : mode silencieux, &eacute;couteurs oubli&eacute;s ou haut-parleur en panne ?</a><a href="/2026/11/wi-fi-ou-bluetooth-grise-sur-un-iphone-bug-logiciel-reglage-oublie-ou-puce-a-remplacer">Wi-Fi ou Bluetooth gris&eacute; sur un iPhone : bug logiciel, r&eacute;glage oubli&eacute; ou puce &agrave; remplacer</a><a href="/2026/11/stockage-plein-ou-partent-vraiment-les-gigaoctets-de-votre-smartphone">Stockage plein : o&ugrave; partent vraiment les gigaoctets de votre smartphone</a><a href="/2026/09/une-seule-barre-de-reseau-et-appels-qui-coupent-sim-antenne-ou-operateur">Une seule barre de r&eacute;seau et des appels qui coupent : SIM, antenne ou op&eacute;rateur ?</a></div></div></div>
+<footer class="site"><div class="wrap">
+<div class="fcols">
+<div><h3>Smartphone Labo</h3><p style="font-size:14px">Blog dédié aux mobiles et Smartphones ainsi qu&#x27;aux nouvelles technologies. Smartphone Labo traite différents sujets et thématiques liés à la High Tech</p></div>
+<div><h3>Explorer</h3><a href="/categorie/news/">News</a><a href="/categorie/samsung/">Samsung</a><a href="/categorie/smartphones/">Smartphones</a><a href="/categorie/trucs-et-astuces/">Trucs et astuces</a><a href="/categorie/apple/">Apple</a></div>
+<div><h3>Archives</h3><a href="/archives/2026/">2026</a><a href="/archives/2025/">2025</a><a href="/archives/2024/">2024</a><a href="/archives/2023/">2023</a><a href="/archives/2022/">2022</a><a href="/archives/2021/">2021</a></div>
+</div>
+<div style="border-top:1px solid var(--line);padding-top:18px;font-size:13.5px">&copy; 2026 Smartphone Labo — Tous droits réservés &middot; <a href="/plan-du-site">Plan du site</a> &middot; <a href="/feed.xml">RSS</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/mentions-legales">Mentions l&eacute;gales</a> &middot; <a href="/politique-de-confidentialite">Confidentialit&eacute;</a></div>
+</div></footer>
+</body></html>
